@@ -1,0 +1,3 @@
+# Google AdSense에서 발급한 ads.txt 한 줄을 아래에 추가하세요.
+# 예시 형식 (실제 pub-ID는 대시보드 안내를 따름):
+# google.com, pub-xxxxxxxxxxxxxxxx, DIRECT, f08c47fec0942fa0
